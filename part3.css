@@ -1,0 +1,69 @@
+.section-c {
+    background-color: rgb(254, 235, 194);
+    padding-block: 40px;
+}
+
+.section-c figure svg {
+    width: 72px;
+    height: 72px;
+
+    display: block;
+
+    margin-inline-start: auto ;
+    margin-inline-end: auto;
+}
+
+.section-c figure figcaption {
+    text-align: center;
+
+    padding-block: 12px;
+
+    font-weight: 700;
+}
+
+figure p {
+    text-align: center;
+    padding-block: 8px;
+    line-height: 1.8;
+}
+
+
+/* Flex's and gaps */
+.flex {
+    display: flex;
+}
+.container-margin-1 .flex {
+    gap: 90px;
+}
+
+.container-margin-2 .flex {
+    gap: 50px;
+}
+/*  */
+
+figure {
+    width: 350px;
+}
+
+/* Fit content is crucial */
+/* Withou it, margins auto would not behave as wanted */
+.section-c .container-margin-1 {
+    width: fit-content;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+}
+
+.section-c .container-margin-2 {
+    width: fit-content;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+}
+
+/* Margining */
+.section-c .container-margin-1 {
+    margin-block-start: 45px;
+}
+
+.section-c .container-margin-2 {
+    margin-block-start: 45px;
+}

@@ -1,0 +1,90 @@
+.section-b .flex {
+    display: flex;
+}
+
+.right {
+    margin-left: 12.5px;
+}
+
+/* Flex for about and skill */
+.right .flex {
+    justify-content: center;
+    gap: 325px;
+}
+/*  */
+
+.right .flex span {
+    font-weight: 500;
+}
+
+.right .flex .about {
+    color: oklab(59.028999999999996% 0.21141 0.11827);
+}
+
+.right .flex .rectangle {
+    margin-top: 8px;
+    justify-self: center;
+    width: 200%;
+    height: 3px;
+    background-color: oklab(60.541999999999994% 0.21683 0.1213);
+}
+
+
+/* From the opening greeting text, selects the word selena */
+.right p:nth-child(2) span {
+    color: red;
+}
+/*  */
+
+.se
+.right p:nth-child(2) {
+    font-weight: 700;
+    font-size: 2.5em;
+}
+
+/* Selects p elements that are indexed 3, 4, 5, so on */
+.right p:nth-child(n +3) {
+    font-weight: 300;
+    line-height: 1.8;
+}
+/*  */
+
+/* Marginning */
+/* Second child is after about and skills */
+.right p:nth-child(2) {
+    margin-top: 40px;
+}
+
+.right p:nth-child(3) {
+    margin-top: 24px;
+}
+
+.right p:nth-child(4) {
+    margin-top: 20px;
+}
+
+.tanda-tangan {
+    margin-top: 35px;
+}
+
+.left {
+    padding-inline: 25px;
+}
+
+.left img {
+    /* display: block; */
+    width: calc(1 * var(--section-b-multiplier));
+    height: calc(1 * var(--section-b-multiplier));
+    object-fit: contain;
+}
+
+.section-b .container {
+    width: 1200px;
+    padding-block: 120px;
+}
+
+.section-b .margin {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}

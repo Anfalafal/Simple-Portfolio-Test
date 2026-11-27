@@ -1,0 +1,31 @@
+/* Use this file as a place for making variables and other generic things that's applied to the whole document */
+
+* {
+    margin: 0;
+}
+
+:root {
+    --section-a-bg-width: 736px;
+    --section-a-bg-height: 552px;
+    --section-a-blur-size: 3px;
+    --section-a-blur-radius: 1px;
+    --section-a-blur-color: rgb(28, 28, 28);
+
+    --section-b-multiplier: 470px;
+
+
+    --section-d-left1: 380px;
+    --section-d-right1: 380px;
+    --section-d-left2: 140px;
+    --section-d-right2: 140px;
+
+    --section-d-multiplier: 90px;
+
+    font-family: Roboto;
+
+    margin: 0;
+}
+
+body {
+    margin: 0;
+}

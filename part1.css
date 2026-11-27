@@ -1,0 +1,100 @@
+.section-a {
+    background-image: url(attachments/img-crazy-skydive.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* r = (100vw / width) * height */
+    padding-bottom: calc((100vw / var(--section-a-bg-width)) * var(--section-a-bg-height));
+    
+}
+
+.section-a .container-margin {
+    max-width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-a .navbar .flex {
+    justify-content: space-between;
+    font-size: x-large;
+
+    /* text-shadow: black;
+    filter: 
+        drop-shadow(
+            var(--section-a-blur-color) 
+            calc(1 * var(--section-a-blur-size)) 
+            calc(1 * var(--section-a-blur-size)) 
+            var(--section-a-blur-radius)
+            )
+        drop-shadow(
+            var(--section-a-blur-color) 
+            calc(1 * var(--section-a-blur-size)) 
+            calc(-1 * var(--section-a-blur-size)) 
+            var(--section-a-blur-radius)
+            )
+        drop-shadow(
+            var(--section-a-blur-color) 
+            calc(-1 * var(--section-a-blur-size)) 
+            calc(-1 * var(--section-a-blur-size))
+            var(--section-a-blur-radius)
+            )
+        drop-shadow(
+            var(--section-a-blur-color) 
+            calc(-1 * var(--section-a-blur-size))
+            calc(1 * var(--section-a-blur-size)) 
+            var(--section-a-blur-radius)
+            )
+    ; */
+}
+
+.section-a .navbar{
+    padding: 30px;
+    color: white;
+}
+
+.section-a .rectangle{
+    background-color: white;
+    margin-top: 6px;
+    width: 120%;
+    height: 2px;
+    justify-self: center;
+}
+
+.section-a {
+    position: relative;
+}
+
+.section-a .menu li {
+    display: inline;
+    font-weight: 200;
+}
+
+.section-a .menu {
+    padding: 0;
+
+    direction: rtl;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+}
+
+.section-a h1 {
+    position: absolute;
+    top: 35%;
+    font-size: 90px;
+    font-weight: 200;
+    color: white;
+}
+
+.section-a h1 strong {
+    display: inline-block;
+}
+
+.section-a > .flex {
+    justify-content: center;
+    height: fit-content;
+}
+
+/* 
+736
+552
+*/
